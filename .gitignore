@@ -1,0 +1,31 @@
+# --------------------------
+# Unreal Engine 기본 제외 목록
+# --------------------------
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+DerivedDataCache/
+.vscode/
+.vs/
+
+# 로그, 캐시, 임시 파일
+*.sdf
+*.suo
+*.user
+*.userosscache
+*.opensdf
+*.VC.db
+*.VC.VC.opendb
+*.log
+*.pdb
+*.db
+*.tmp
+*.temp
+*.bak
+*.swp
+
+# OS/에디터 임시 파일
+.DS_Store
+Thumbs.db
+desktop.ini
