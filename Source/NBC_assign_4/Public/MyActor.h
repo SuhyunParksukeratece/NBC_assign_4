@@ -21,9 +21,17 @@ protected:
 
 public:	
 	// Called every frame
-	int32_t Step();
-	void move();
 	virtual void Tick(float DeltaTime) override;
 private:
+	//function
+	float distance(FVector2D first, FVector2D second);
+	void move(int Count, int Probability);
+	int32_t Step(int MinValue, int MaxValue);
+	void TriggerEventWithProbability(int Probability);
+
+	//variable
+	FVector2D PrePosition;
 	FVector2D CurrentPosition;
+	int Count;
+	int TotalEvent;
 };
